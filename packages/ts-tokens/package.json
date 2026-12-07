@@ -215,7 +215,7 @@
     "chalk": "^5.6.2",
     "ora": "^9.3.0",
     "tweetnacl": "^1.0.3",
-    "@inquirer/prompts": "^8.2.1",
+    "@inquirer/prompts": "^9.0.0",
     "@stacksjs/clapp": "^0.2.0",
     "ts-governance": "workspace:*"
   },
